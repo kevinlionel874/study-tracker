@@ -5,17 +5,17 @@
 // The build fills in CACHE_NAME and PRECACHE_URLS and writes the result to
 // sw.js (see vite.config.ts). The dev server doesn't use it.
 
-const CACHE_NAME = "study-tracker-b240eec226b6";
+const CACHE_NAME = "study-tracker-a42484a30186";
 const PRECACHE_URLS = [
   "./",
-  "assets/index-CqLPY_Hk.js",
+  "assets/index-C9ms_KAq.js",
   "assets/index.esm-BqERl4ov.js",
   "assets/index.esm-CSFFbSE9.js",
   "assets/index.esm-DLczCD-c.js",
   "assets/index.esm2017-Bhx3z6WW.js",
-  "assets/leaflet-src-Dbwj7llU.js",
-  "assets/petScene-DR8mvNJK.js",
-  "assets/index-Bb_GG6ym.css",
+  "assets/leaflet-src-D-d4tmle.js",
+  "assets/petScene-DMlRheBR.js",
+  "assets/index-BhdK-rgM.css",
   "assets/leaflet-vh-t_kPv.css",
   "assets/montserrat-cyrillic-ext-wght-normal-CO5hGrJv.woff2",
   "assets/montserrat-cyrillic-wght-normal-EAA9jha_.woff2",
